@@ -6,6 +6,7 @@ title: Automotive cybersecurity briefings
 # Automotive cybersecurity briefings
 
 Dated, immutable security briefings organized by publication date.
+- [[briefings/automotive/2026/12/2026-12-03|Automotive Cybersecurity Briefing — 2026-12-03]] — A new policy paper uses UN R155 to explain how mandatory procedures can coexist with risk-based cybersecurity outcomes.
 - [[briefings/automotive/2026/12/2026-12-01|Automotive Cybersecurity Briefing — 2026-12-01]] — No new automotive-specific item qualified for inclusion. CISA's mirror added two entries since the previous snapshot, with no verified automotive connection.
 - [[briefings/automotive/2026/11/2026-11-30|Automotive Cybersecurity Briefing — 2026-11-30]] — No new automotive-specific advisory, paper, or standards change qualified for inclusion in the sources checked.
 - [[briefings/automotive/2026/11/2026-11-29|Automotive Cybersecurity Briefing — 2026-11-29]] — A new synthetic V2V benchmark separates simulated attack probability from communication features used to evaluate detection.
