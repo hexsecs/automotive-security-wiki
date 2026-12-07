@@ -14,6 +14,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import html
+import json
 import os
 import posixpath
 import re
@@ -142,6 +143,15 @@ class Site:
             key=lambda p: (p.date or dt.date.min),
             reverse=True,
         )
+        self.guides = [p for p in self.pages.values() if p.rel.startswith("guides/") and p.kind == "synthesis"]
+        self.graph_pages = {p.rel: p for p in self.concepts + self.entities + self.guides
+                            + self.briefings + self.friday_briefings}
+        self.backlinks = {rel: [] for rel in self.graph_pages}
+        self.edges = []
+        for source in sorted(self.graph_pages.values(), key=lambda p: p.rel):
+            for target in self.explicit_neighbors(source):
+                self.backlinks[target].append(source)
+                self.edges.append({"from": source.rel, "to": target})
         for b in self.briefings + self.friday_briefings:
             b.data.update(analyse_briefing(b))
 
@@ -153,6 +163,33 @@ class Site:
             return self.pages[target[5:]]
         stem = posixpath.basename(target)
         return self.slugs.get(stem)
+
+
+    def explicit_neighbors(self, source: Page) -> list[str]:
+        """Read page-to-page links, excluding code, raw sources and navigation."""
+        body = re.sub(r"(?ms)^(```|~~~).*?^\1[^\n]*$", "", source.body)
+        body = re.sub(r"(?s)<!--.*?-->|(?<!`)(`+)[^\n]*?\1(?!`)", "", body)
+        neighbors = set()
+        for target in re.findall(r"\[\[([^\]#|]+)(?:[|#][^\]]*)?\]\]", body):
+            target = target.strip().removesuffix(".md")
+            page = self.pages.get(target)
+            if not page and "/" not in target:
+                matches = [p for p in self.pages.values() if p.stem == target and not p.rel.startswith("sources/")]
+                page = matches[0] if len(matches) == 1 else None
+            if page:
+                neighbors.add(page.rel)
+        for target in re.findall(r"(?<!!)\[[^\]\n]+\]\(([^)\s]+\.md)(?:#[^)\s]+)?\)", body):
+            rel = posixpath.normpath(posixpath.join(posixpath.dirname(source.rel), target))
+            neighbors.add(rel.removesuffix(".md"))
+        return sorted((neighbors & self.graph_pages.keys()) - {source.rel})
+
+    def graph_json(self) -> str:
+        pages = [{"id": p.rel, "uid": p.meta.get("uid"), "kind": p.kind,
+                  "title": p.title, "summary": p.meta.get("summary", ""), "url": p.url,
+                  "markdown": f"{REPO_URL}/blob/main/wiki/{p.rel}.md"}
+                 for p in sorted(self.graph_pages.values(), key=lambda p: p.rel)]
+        return json.dumps({"version": 1, "pages": pages, "links": self.edges},
+                          ensure_ascii=False, sort_keys=True, indent=2) + "\n"
 
 
 # --------------------------------------------------------------------------
@@ -637,6 +674,7 @@ def masthead(page: Page, site: Site, active: str) -> str:
     <a class="brand" href="{esc(root)}">{grille_mark()}<span><span class="eyebrow">Field notes · open archive</span>
     <span class="wordmark">Automotive Security Research</span></span></a>
     <nav class="nav" aria-label="Sections">
+      {nav("guides/reading-paths.html", "Start here", "guides") if site.guides else ""}
       {nav("briefings/automotive/index.html", "Briefings", "briefings")}
       {nav("concepts/index.html", "Notes", "concepts")}
       {nav("sources/index.html", "Sources", "sources")}
@@ -782,6 +820,7 @@ def build_home(site: Site, fragment=False) -> str:
       <div class="actions">
         <a class="btn primary" href="{esc(relurl(page.url, latest.url))}">Read the latest briefing</a>
         <a class="btn" href="briefings/automotive/index.html">Browse the archive</a>
+        {'<a class="btn" href="guides/reading-paths.html">Start with a question</a>' if site.guides else ""}
       </div>
     </div>
     <figure class="plate">
@@ -955,6 +994,7 @@ def build_briefing(site: Site, b: Page) -> str:
     {('<section class="prose-sec"><h2>Citations</h2>' + r.citations_html() + '</section>') if r.cites else ''}
   </article>
   <aside class="side">
+    {backlinks_html(site, b)}
     <div class="side-box"><h2>Sources cited</h2><ul class="srclist">{''.join(srcs) or '<li class="muted">None listed</li>'}</ul></div>
     <div class="side-box"><h2>Filed under</h2><div class="chips">{tags}</div></div>
     <div class="side-box"><h2>Record</h2><dl class="kv"><div><dt>Depth</dt><dd>{esc(b.meta.get('depth', '—'))}</dd></div><div><dt>Contested</dt><dd>{'Yes' if b.meta.get('contested') else 'No'}</dd></div><div><dt>Snapshot</dt><dd>Immutable</dd></div></dl>
@@ -1033,12 +1073,46 @@ def build_friday_archive(site: Site) -> str:
                     "The weekly automotive cybersecurity research briefs.")
 
 
+def backlinks_html(site: Site, p: Page) -> str:
+    inbound = site.backlinks.get(p.rel, [])
+    if not inbound:
+        return ""
+    items = "".join(
+        f'<li><a href="{esc(relurl(p.url, other.url))}">{esc(other.title)}</a></li>'
+        for other in sorted(inbound, key=lambda other: (other.title.casefold(), other.rel))
+    )
+    return f'<div class="side-box"><h2>Linked from</h2><ul class="srclist">{items}</ul></div>'
+
+
+def build_guide(site: Site, page: Page) -> str:
+    renderer = Renderer(site, page)
+    raw = f"{REPO_URL}/blob/main/wiki/{page.rel}.md"
+    summary = str(page.meta.get("summary", ""))
+    body = f"""
+<header class="shell page-head">
+  <p class="eyebrow">Reading paths</p>
+  <h1 class="display sm">{esc(page.title)}</h1>
+  <p class="lede">{esc(summary)}</p>
+</header>
+<div class="shell doc-grid">
+  <article class="doc prose">{renderer.render(page.body)}</article>
+  <aside class="side">
+    <div class="side-box"><h2>Other formats</h2>
+      <ul class="srclist">
+        <li><a href="{esc(raw)}" rel="noopener">Source Markdown</a></li>
+        <li><a href="{esc(relurl(page.url, 'knowledge-graph.json'))}">Knowledge graph JSON</a></li>
+      </ul>
+    </div>
+    {backlinks_html(site, page)}
+  </aside>
+</div>"""
+    return document(page, site, page.title, body, "guides", summary)
+
+
 def build_concept(site: Site, c: Page) -> str:
     r = Renderer(site, c)
     content = r.render(c.body)
     srcs = source_items(site, r, c)
-    mentions = [b for b in site.briefings if c.stem in b.body or b.rel in c.body]
-    ment = "".join(f'<li><a href="{esc(relurl(c.url, b.url))}">{fmt_date(b.date, True)}</a><small>{esc(clip(b.data["lead"], 70))}</small></li>' for b in mentions[:8])
     lvl, lab = confidence_level(str(c.meta.get("confidence", "")))
     body = f"""
 <div class="shell crumbs"><a href="{esc(relurl(c.url, 'index.html'))}">Home</a> / <a href="{esc(relurl(c.url, 'concepts/index.html'))}">Notes</a> / {esc(c.title)}</div>
@@ -1052,7 +1126,7 @@ def build_concept(site: Site, c: Page) -> str:
   {('<section class="prose-sec"><h2>Citations</h2>' + r.citations_html() + '</section>') if r.cites else ''}</article>
   <aside class="side">
     <div class="side-box"><h2>Source records</h2><ul class="srclist">{''.join(srcs) or '<li class="muted">None</li>'}</ul></div>
-    {f'<div class="side-box"><h2>Mentioned in briefings</h2><ul class="srclist">{ment}</ul></div>' if ment else ''}
+    {backlinks_html(site, c)}
   </aside>
 </div>"""
     return document(c, site, c.title, body, "concepts", clip(strip_md(str(c.meta.get("summary", ""))), 155))
@@ -1198,6 +1272,9 @@ def main():
     for c in site.concepts + site.entities:
         write(out, c.url, build_concept(site, c))
     write(out, "concepts/index.html", build_concept_index(site))
+    for page in site.guides:
+        write(out, page.url, build_guide(site, page))
+    write(out, "knowledge-graph.json", site.graph_json())
     for s in site.sources:
         write(out, s.url, build_source(site, s))
     write(out, "sources/index.html", build_source_index(site))

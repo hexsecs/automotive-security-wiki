@@ -8,6 +8,10 @@ summary: Public, source-grounded automotive cybersecurity research archive.
 
 A public, source-grounded archive of automotive cybersecurity briefings and durable research notes.
 
+## Start with a question
+
+- [Automotive security reading paths](guides/reading-paths.md): catch up, find a requirement, compare defenses, or trace a claim to its evidence.
+
 ## Briefings
 
 - [[briefings/automotive/index|Automotive cybersecurity briefings]]

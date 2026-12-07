@@ -6,6 +6,7 @@ description: Public source-grounded automotive cybersecurity research archive.
 layout:
   pages: wiki
   index: wiki/index.md
+  schema: SCHEMA.md
   sources: wiki/sources
   checksums: wiki/sources/MANIFEST.sha256
 profile: wiki

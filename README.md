@@ -14,7 +14,7 @@ Read it online: https://hexsecs.github.io/automotive-security-wiki/
 
 This repository intentionally excludes the private wiki's unrelated research, operational notes, credentials, compatibility pages, and full raw source captures. Source records preserve provenance without republishing article or paper text.
 
-Start here: [briefings/automotive](wiki/briefings/automotive/index.md).
+Start here: [reading paths](wiki/guides/reading-paths.md) or the [OpenShelf index](wiki/index.md). Contributors and agents should follow [AGENTS.md](AGENTS.md).
 
 ## Website
 
