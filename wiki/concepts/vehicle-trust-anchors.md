@@ -10,7 +10,7 @@ aliases:
 - "HSMs"
 - "HSM"
 created: 2026-11-21
-updated: 2026-11-26
+updated: 2026-12-07
 type: concept
 tags:
 - research
@@ -24,6 +24,14 @@ sources:
 - wiki/sources/automotive-hsms-architectural-challenges-security-implications-2026-08-25.md
 - wiki/sources/sk-hynix-lpddr5x-iso-sae-21434-2026-11-11.md
 - wiki/sources/vehicular-edge-ids-post-quantum-cryptography-2026-11-19.md
+- wiki/sources/friday-horcrux.md
+- wiki/sources/friday-acvp.md
+- wiki/sources/friday-hbm.md
+- wiki/sources/friday-fivegaa.md
+- wiki/sources/friday-pquip.md
+- wiki/sources/friday-nistdec.md
+- wiki/sources/friday-wolf.md
+- wiki/sources/friday-canfd.md
 confidence: medium
 contested: false
 contradictions: []
@@ -36,6 +44,11 @@ summary: Vehicle trust anchors are the hardware and cryptographic roots (HSMs, T
 
 ## Definition
 Trust anchors are the roots a vehicle's security depends on: hardware security modules (HSMs) and TPMs that hold keys, the message-authentication schemes that protect in-vehicle traffic, and the PKI behind V2X and Plug & Charge. Two forces are reshaping them: zonal architectures that centralize compute, and the expected migration to post-quantum cryptography (PQC) for long-lived vehicles.
+
+## Separate migration planning, validation and implementation evidence
+- Inventory immutable boot verification, updateable gateway/HSM code, long-lived provisioning identities, and backend signers separately. The 5GAA impact assessment and NIST December statement inform dependency planning; neither establishes a vehicle-specific compliance deadline. The constrained-device PQUIP text remains a draft in the RFC Editor queue as checked December 7. ^[sources/friday-fivegaa.md] ^[sources/friday-nistdec.md] ^[sources/friday-pquip.md]
+- A conformance protocol checks specified algorithm behavior. It does not establish isolation, physical resilience or acceptable worst-case timing. The HORCRUX evaluation is a hardware research result, the wolfSSL announcement is vendor evidence, and the Auto-ISAC HBOM discussion is provenance context. Keep these evidence classes separate. ^[sources/friday-acvp.md] ^[sources/friday-horcrux.md] ^[sources/friday-wolf.md] ^[sources/friday-hbm.md]
+- Candidate CAN-FD authentication measurements apply to their bench configuration; compare protocol assumptions and independent cryptographic review before adopting a new design. ^[sources/friday-canfd.md]
 
 ## What the archive shows
 - **PQC costs are measurable but scenario-bound.** A comparison of ML-KEM (Kyber), ML-DSA (Dilithium) and FALCON in simulated rural V2V and urban V2X scenarios, against an ECDSA/ECDH baseline, reports low Kyber KEM latency, balanced Dilithium signatures, and costly FALCON key generation and signing with efficient verification. ^[sources/post-quantum-cryptography-automotive-context-2026-10-28.md]

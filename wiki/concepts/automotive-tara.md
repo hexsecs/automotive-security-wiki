@@ -4,7 +4,7 @@ title: Automotive TARA
 aliases:
 - "TARA"
 created: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-07
 type: concept
 tags:
 - research
@@ -21,6 +21,11 @@ sources:
 - wiki/sources/sk-hynix-lpddr5x-iso-sae-21434-2026-11-11.md
 - wiki/sources/lg-uplus-iso-sae-21434-ml3-2026-11-10.md
 - wiki/sources/vicone-bluebinaries-automotive-cybersecurity-workflows-2026-10-27.md
+- wiki/sources/friday-autotara.md
+- wiki/sources/friday-hwtara.md
+- wiki/sources/friday-funct.md
+- wiki/sources/friday-isovv.md
+- wiki/sources/friday-zt.md
 confidence: medium
 contested: false
 contradictions: []
@@ -30,6 +35,10 @@ summary: Threat analysis and risk assessment (TARA) is the ISO/SAE 21434 process
 ---
 
 # Automotive TARA
+
+## Trace feasibility and system-level validation
+- Record physical-access assumptions and assess sensitivity when a feasibility scale collapses distinct attacker capabilities. Combining ISO/SAE 21434 with an external prioritization method can help rank mitigations, but an academic mapping does not change the standard. ^[sources/friday-hwtara.md] ^[sources/friday-autotara.md]
+- Map each component failure to an affected vehicle function, then link the resulting cybersecurity claim to a V&V criterion. ISO/SAE TR 8477 adds planning context; publisher-abstract evidence does not establish detailed requirements. Evaluate dynamic access policies separately under controller outage and vehicle-state constraints. ^[sources/friday-funct.md] ^[sources/friday-isovv.md] ^[sources/friday-zt.md]
 
 ## Definition
 Threat analysis and risk assessment (TARA) is the core ISO/SAE 21434 activity for identifying vehicle assets, damage scenarios, threat scenarios and attack paths, then rating their feasibility and impact to derive cybersecurity goals. It feeds the cybersecurity management system (CSMS) that UNECE R155 expects OEMs and suppliers to operate.
