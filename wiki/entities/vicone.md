@@ -20,9 +20,7 @@ sources:
 confidence: medium
 contested: false
 contradictions: []
-summary: Automotive cybersecurity vendor whose CyberThreat Research Lab is the most
-  frequent researcher-analysis source in this archive. Treat its output as vendor
-  research, separate from independent evidence.
+summary: Automotive cybersecurity vendor and frequent source of threat research; distinguish its analysis from independent evidence.
 ---
 
 # VicOne

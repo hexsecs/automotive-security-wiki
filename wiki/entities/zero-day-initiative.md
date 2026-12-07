@@ -18,9 +18,7 @@ sources:
 confidence: high
 contested: false
 contradictions: []
-summary: Vulnerability-disclosure program whose November 2026 advisories on the United
-  Chargers Grizzl-E Smart 40A and ChargePoint Home Flex are the archive's most concrete
-  EV-charger findings.
+summary: Coordinated vulnerability-disclosure program and a source of advisories on EV chargers and related products.
 ---
 
 # Zero Day Initiative

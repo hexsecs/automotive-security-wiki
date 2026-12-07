@@ -31,9 +31,7 @@ sources:
 confidence: medium
 contested: false
 contradictions: []
-summary: In-vehicle intrusion detection research reports strong benchmark numbers,
-  but thin public datasets and adaptive attacks mean those numbers rarely transfer to
-  real vehicles without reproduction.
+summary: In-vehicle intrusion detection benchmarks need dataset, testbed, and deployment context before their results can be generalized.
 ---
 
 # In-Vehicle IDS Evaluation
