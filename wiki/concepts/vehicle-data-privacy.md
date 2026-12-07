@@ -22,8 +22,7 @@ sources:
 confidence: medium
 contested: false
 contradictions: []
-summary: Vehicle data privacy concerns what can be inferred from telemetry, CAN data and
-  shared learning. Removing obvious fields such as GPS does not remove location risk.
+summary: Removing explicit GPS coordinates does not necessarily prevent location inference from vehicle telemetry and related data.
 ---
 
 # Vehicle Data Privacy

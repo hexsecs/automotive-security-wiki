@@ -29,9 +29,7 @@ sources:
 confidence: medium
 contested: false
 contradictions: []
-summary: Threat analysis and risk assessment (TARA) is the ISO/SAE 21434 process for
-  identifying vehicle assets, threats, attack paths and risk. Recent work stresses
-  structured attack taxonomies, traceability to controls, and honest feasibility scoring.
+summary: ISO/SAE 21434 threat analysis and risk assessment connects vehicle assets and threats to feasibility, impact, and cybersecurity goals.
 ---
 
 # Automotive TARA

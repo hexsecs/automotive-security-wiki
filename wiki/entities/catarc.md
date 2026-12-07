@@ -17,9 +17,7 @@ sources:
 confidence: high
 contested: false
 contradictions: []
-summary: China Automotive Technology and Research Center, whose standards platform
-  published two November 2026 consultations that bring AI and battery-system security
-  into Chinese automotive standards.
+summary: Chinese automotive research organization whose standards platform publishes consultations on AI and battery-system security.
 ---
 
 # CATARC

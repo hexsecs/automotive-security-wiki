@@ -27,6 +27,7 @@ A public, source-grounded archive of automotive cybersecurity briefings and dura
 - [[concepts/ev-charging-security|EV charging security]]
 - [[concepts/gnss-spoofing|GNSS spoofing]]
 - [[concepts/in-vehicle-ids-evaluation|In-vehicle IDS evaluation]]
+- [[concepts/ota-recovery-and-regression-testing|OTA recovery and regression testing]]
 - [[concepts/software-defined-vehicles|Software-defined vehicles]]
 - [[concepts/v2x-security|V2X security]]
 - [[concepts/vehicle-data-privacy|Vehicle data privacy]]

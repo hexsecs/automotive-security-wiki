@@ -19,9 +19,7 @@ sources:
 confidence: medium
 contested: false
 contradictions: []
-summary: Android Automotive OS (AAOS) runs infotainment and cockpit software in many
-  vehicles. Its monthly security bulletins make it a recurring patch-coordination
-  workstream that depends on OEM and supplier firmware.
+summary: Android Automotive OS security bulletins support patch coordination across infotainment, OEM firmware, and suppliers.
 ---
 
 # Android Automotive OS Security

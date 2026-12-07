@@ -20,9 +20,7 @@ sources:
 confidence: medium
 contested: false
 contradictions: []
-summary: Connected-vehicle identity covers the customer accounts, mobile apps, identity
-  platforms and backend APIs that let owners reach their cars remotely. Failures there
-  can grant owner-equivalent access without touching the vehicle.
+summary: Customer accounts, mobile apps, and backend APIs can grant owner-equivalent access without physical access to the vehicle.
 ---
 
 # Connected-Vehicle Identity and Apps

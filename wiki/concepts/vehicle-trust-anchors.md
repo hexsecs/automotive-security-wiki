@@ -35,9 +35,7 @@ sources:
 confidence: medium
 contested: false
 contradictions: []
-summary: Vehicle trust anchors are the hardware and cryptographic roots (HSMs, TPMs,
-  message authentication, PKI) that vehicles depend on. Zonal architectures and
-  post-quantum migration are both reshaping where they live.
+summary: Hardware and cryptographic roots of trust in vehicles, including how zonal architectures and post-quantum migration change their placement.
 ---
 
 # Vehicle Trust Anchors and Cryptography

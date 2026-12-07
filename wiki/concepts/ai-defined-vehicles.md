@@ -24,9 +24,7 @@ sources:
 confidence: medium
 contested: false
 contradictions: []
-summary: AI-defined vehicles give learned models and AI agents a central role in vehicle
-  decisions. Security then has to cover the path from manipulated input, through model
-  or agent decision, to vehicle action.
+summary: Security for AI-defined vehicles must cover the path from manipulated input through a model or agent decision to physical vehicle action.
 ---
 
 # AI-Defined Vehicles

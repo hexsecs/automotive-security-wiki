@@ -26,9 +26,7 @@ sources:
 confidence: medium
 contested: false
 contradictions: []
-summary: V2X security covers the links between vehicles, roadside units and networks,
-  whether direct (DSRC, C-V2X sidelink) or network-mediated, and the trust decisions
-  vehicles make on what those links tell them.
+summary: V2X security concerns what vehicles trust from other vehicles, roadside units, and networks over direct and network-mediated links.
 ---
 
 # V2X Security
