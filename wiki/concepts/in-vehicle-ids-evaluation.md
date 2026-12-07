@@ -6,7 +6,7 @@ aliases:
 - "vehicle IDS"
 - "intrusion detection"
 created: 2026-11-21
-updated: 2026-11-26
+updated: 2026-12-07
 type: concept
 tags:
 - research
@@ -20,6 +20,14 @@ sources:
 - wiki/sources/deep-defence-on-wheels-dual-ids-in-vehicle-network-security-2026-10-05.md
 - wiki/sources/mids-detecting-stealthy-masquerade-and-tampering-attacks-on-can-bus-via-bidirectional-mamba-2026-06-17.md
 - wiki/sources/vehicular-edge-ids-post-quantum-cryptography-2026-11-19.md
+- wiki/sources/friday-cross.md
+- wiki/sources/friday-structcan.md
+- wiki/sources/friday-autohack.md
+- wiki/sources/friday-xspur.md
+- wiki/sources/friday-twin.md
+- wiki/sources/friday-physicalcan.md
+- wiki/sources/friday-canbench.md
+- wiki/sources/friday-candle.md
 confidence: medium
 contested: false
 contradictions: []
@@ -40,6 +48,11 @@ In-vehicle intrusion detection systems (IDS) watch CAN and automotive Ethernet t
 - **Adaptive attackers can stay under thresholds.** A model-free false-data-injection attack kept attack-period alarm rates below 2.4% at a matched 1% false-alarm point across the monitors it was tested against. ^[sources/arxiv-2611-20293-model-free-stealthy-vehicle-attack-2026-11-15.md]
 
 - **Benchmark hygiene can change the deployment decision.** A vehicular edge study removed label and identity fields, de-duplicated records, and split VeReMi NextGen by sender. CICIoV2024 retained 694 unique records on the selected raw CAN fields, and the authors did not validate across vehicles or chronologically. The study also evaluates detector and post-quantum cryptography choices under a shared deadline and bandwidth budget. Its embedded timing estimates should be checked on the target gateway under representative load. ^[sources/vehicular-edge-ids-post-quantum-cryptography-2026-11-19.md]
+
+## Dataset and testbed transfer
+- Cross-dataset comparisons and the VehicleSec structural-gap poster show why matching feature names is not enough: vehicle, message-ID space, timing and trace composition can differ materially. Report vehicle- and time-separated splits, false alarms under normal load, and confidence intervals rather than pooling unlike corpora. ^[sources/friday-cross.md] ^[sources/friday-structcan.md]
+- AutoHack contributes a real-vehicle, multi-bus dataset; a physical CAN bench tests implementation latency under an explicit setup. Neither alone establishes operational fleet performance. Record evaluation environment and resource cost alongside scores. The CANDLe conference record is a reproducibility lead, not evidence that this wiki reran it. ^[sources/friday-autohack.md] ^[sources/friday-physicalcan.md] ^[sources/friday-canbench.md] ^[sources/friday-candle.md]
+- Powertrain digital twins can formalize consistency across measurements, while X-SPUR looks at Automotive Ethernet protocol context. Compare their evaluation conditions, not their headline accuracy, before drawing any common deployment conclusion. ^[sources/friday-twin.md] ^[sources/friday-xspur.md]
 
 ## Evidence checklist
 Before comparing or adopting an in-vehicle IDS result, record:

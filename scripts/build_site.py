@@ -122,7 +122,12 @@ class Site:
             if names else None
         )
         self.briefings = sorted(
-            (p for p in self.pages.values() if p.kind == "briefing"),
+            (p for p in self.pages.values() if p.kind == "briefing" and p.meta.get("cadence") != "friday"),
+            key=lambda p: p.date,
+            reverse=True,
+        )
+        self.friday_briefings = sorted(
+            (p for p in self.pages.values() if p.kind == "briefing" and p.meta.get("cadence") == "friday"),
             key=lambda p: p.date,
             reverse=True,
         )
@@ -137,7 +142,7 @@ class Site:
             key=lambda p: (p.date or dt.date.min),
             reverse=True,
         )
-        for b in self.briefings:
+        for b in self.briefings + self.friday_briefings:
             b.data.update(analyse_briefing(b))
 
     def resolve(self, target: str) -> Page | None:
@@ -431,7 +436,7 @@ class Renderer:
         for kind, val in blocks:
             if kind == "h1" and skip_h1:
                 continue
-            if kind.startswith("h"):
+            if kind in ("h1", "h2", "h3", "h4", "h5", "h6"):
                 lvl = int(kind[1])
                 if lvl <= 2:
                     self.new_section()
@@ -852,9 +857,14 @@ def build_home(site: Site, fragment=False) -> str:
 def build_briefing(site: Site, b: Page) -> str:
     r = Renderer(site, b)
     d = b.data
-    idx = site.briefings.index(b)
-    newer = site.briefings[idx - 1] if idx > 0 else None
-    older = site.briefings[idx + 1] if idx + 1 < len(site.briefings) else None
+    is_friday = b.meta.get("cadence") == "friday"
+    series = site.friday_briefings if is_friday else site.briefings
+    archive_url = "briefings/automotive/friday/index.html" if is_friday else "briefings/automotive/index.html"
+    archive_name = "Friday research" if is_friday else "Briefings"
+    issue_name = "Friday automotive cybersecurity research" if is_friday else "Automotive cybersecurity briefing"
+    idx = series.index(b)
+    newer = series[idx - 1] if idx > 0 else None
+    older = series[idx + 1] if idx + 1 < len(series) else None
 
     blocks = r.blocks(b.body)
     intro, sections, cur = [], [], None
@@ -929,11 +939,11 @@ def build_briefing(site: Site, b: Page) -> str:
 
     tags = "".join(f'<span class="chip plain">{esc(t)}</span>' for t in b.meta.get("tags") or [])
     body = f"""
-<div class="shell crumbs"><a href="{esc(relurl(b.url, 'index.html'))}">Home</a> / <a href="{esc(relurl(b.url, 'briefings/automotive/index.html'))}">Briefings</a> / {b.date.isoformat()}</div>
+<div class="shell crumbs"><a href="{esc(relurl(b.url, 'index.html'))}">Home</a> / <a href="{esc(relurl(b.url, archive_url))}">{archive_name}</a> / {b.date.isoformat()}</div>
 <header class="shell doc-head">
   <div class="datecol"><span class="date big">{b.date.day:02d}<small>{MONTHS[b.date.month - 1]} {b.date.year}</small></span></div>
   <div class="doc-title">
-    <p class="eyebrow">Automotive cybersecurity briefing · Issue {len(site.briefings) - idx:02d}</p>
+    <p class="eyebrow">{issue_name} · Issue {len(series) - idx:02d}</p>
     <h1>{esc(d["lead"])}</h1>
     <div class="doc-meta">{meter(d["conf_level"], d["conf_label"])}<span>{esc(window[1]) if window else ""}</span></div>
   </div>
@@ -953,7 +963,7 @@ def build_briefing(site: Site, b: Page) -> str:
 </div>
 <div class="shell">{pager}</div>
 """
-    return document(b, site, f"Briefing {b.date.isoformat()}", body, "briefings",
+    return document(b, site, f"{archive_name} {b.date.isoformat()}", body, "briefings",
                     clip(d["assessment"], 155))
 
 
@@ -975,12 +985,17 @@ def build_briefing_index(site: Site) -> str:
     <span class="row-main"><strong>{esc(d['lead'])}</strong><small>{esc(clip(d['assessment'], 170))}</small><span class="chips">{fams}</span></span>
     {meter(d['conf_level'], d['conf_label'], True)}
   </a></li>""")
+    friday_link = (
+        '<p><a class="btn" href="friday/index.html">Browse Friday research briefs</a></p>'
+        if site.friday_briefings else ""
+    )
     body = f"""
 <div class="shell crumbs"><a href="../../index.html">Home</a> / Briefings</div>
 <header class="shell page-head">
   <p class="eyebrow">Dated · immutable · source-grounded</p>
   <h1 class="display sm">Briefing archive</h1>
-  <p class="lede">Each issue covers a seven-day window and is kept as written. Confidence labels describe the strength of the evidence, not the severity of a vulnerability.</p>
+  <p class="lede">This archive contains the daily briefs. Confidence labels describe evidence strength, not vulnerability severity.</p>
+  {friday_link}
 </header>
 <section class="shell">
   <div class="dial"><div class="dial-scroll">{dial_svg(site, page)}</div>
@@ -995,6 +1010,27 @@ def build_briefing_index(site: Site) -> str:
 </section>"""
     return document(page, site, "Briefing Archive", body, "briefings",
                     "Every dated automotive cybersecurity briefing in the public archive.")
+
+
+def build_friday_archive(site: Site) -> str:
+    page = site.pages["briefings/automotive/friday/index"]
+    rows = "".join(
+        f'<li class="row"><a href="{esc(relurl(page.url, b.url))}"><span class="date">'
+        f'{fmt_date(b.date, True)}</span><span class="row-main"><strong>'
+        f'{esc(b.data["assessment"])}</strong></span></a></li>'
+        for b in site.friday_briefings
+    )
+    body = f"""
+<div class="shell crumbs"><a href="{esc(relurl(page.url, 'index.html'))}">Home</a> /
+  <a href="{esc(relurl(page.url, 'briefings/automotive/index.html'))}">Daily briefings</a> / Friday research</div>
+<header class="shell page-head">
+  <p class="eyebrow">Weekly research archive · {len(site.friday_briefings)} editions</p>
+  <h1 class="display sm">Friday automotive cybersecurity research</h1>
+  <p class="lede">Public archival editions of the Friday research series, with source dispositions separate from the historical prose. July 24 was not present in the recovered series.</p>
+</header>
+<section class="shell"><ol class="archive">{rows}</ol></section>"""
+    return document(page, site, "Friday Research Archive", body, "briefings",
+                    "The weekly automotive cybersecurity research briefs.")
 
 
 def build_concept(site: Site, c: Page) -> str:
@@ -1153,9 +1189,11 @@ def main():
     write(out, "index.html", build_home(site))
     if args.fragment_home:
         write(out, "index.fragment.html", build_home(site, fragment=True))
-    for b in site.briefings:
+    for b in site.briefings + site.friday_briefings:
         write(out, b.url, build_briefing(site, b))
     write(out, "briefings/automotive/index.html", build_briefing_index(site))
+    if site.friday_briefings:
+        write(out, "briefings/automotive/friday/index.html", build_friday_archive(site))
     write(out, "briefings/index.html", '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=automotive/index.html"><title>Briefings</title><a href="automotive/index.html">Briefing archive</a>')
     for c in site.concepts + site.entities:
         write(out, c.url, build_concept(site, c))
