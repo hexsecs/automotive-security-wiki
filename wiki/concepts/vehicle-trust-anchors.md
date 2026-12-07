@@ -57,6 +57,8 @@ Trust anchors are the roots a vehicle's security depends on: hardware security m
 - **HSMs are one layer, not the answer.** Automotive HSMs support secure boot, key storage, secure execution and signing, but leave isolation, performance, updateability, side-channel and post-quantum trade-offs open. ^[sources/automotive-hsms-architectural-challenges-security-implications-2026-08-25.md]
 - **Memory is part of the trust surface.** SK hynix frames automotive memory as security-relevant for sensor inputs, AI results and cryptographic material. ^[sources/sk-hynix-lpddr5x-iso-sae-21434-2026-11-11.md]
 
+The [OTA recovery note](ota-recovery-and-regression-testing.md) gives a distinct acceptance question: even if the trust anchor can verify the update, can the vehicle resume safely after interrupted installation?
+
 ## Working guidance
 - Ask suppliers for message-size, latency, CPU and RAM figures, key rotation and downgrade/migration assumptions before putting PQC numbers into a crypto-agility roadmap.
 - For centralized trust anchors, test failure handling, key-use authorization between ECUs, provisioning, recovery and blast radius.

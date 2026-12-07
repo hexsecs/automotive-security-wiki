@@ -31,6 +31,8 @@ Automotive CAN refers to Controller Area Network systems and data used in vehicl
 
 Wikipedia: [CAN bus](https://en.wikipedia.org/wiki/CAN_bus)
 
+When comparing network defenses, separate what the network or gateway enforces from what can be observed. The [IDS evaluation note](in-vehicle-ids-evaluation.md) explains what dataset and deployment evidence is needed before relying on detection.
+
 ## Current notes
 - Useful future subtopics may include J1939, UDS, SocketCAN, decoding workflows, trace analysis, diagnostic automation, and stealthy attack detection.
 - Recent work on can-masquerade-attacks shows that timing-based IDS assumptions are not enough when an attacker can substitute frames in situ while preserving periodicity.

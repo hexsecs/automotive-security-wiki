@@ -52,6 +52,8 @@ In-vehicle intrusion detection systems (IDS) watch CAN and automotive Ethernet t
 - AutoHack contributes a real-vehicle, multi-bus dataset; a physical CAN bench tests implementation latency under an explicit setup. Neither alone establishes operational fleet performance. Record evaluation environment and resource cost alongside scores. The CANDLe conference record is a reproducibility lead, not evidence that this wiki reran it. ^[sources/friday-autohack.md] ^[sources/friday-physicalcan.md] ^[sources/friday-canbench.md] ^[sources/friday-candle.md]
 - Powertrain digital twins can formalize consistency across measurements, while X-SPUR looks at Automotive Ethernet protocol context. Compare their evaluation conditions, not their headline accuracy, before drawing any common deployment conclusion. ^[sources/friday-twin.md] ^[sources/friday-xspur.md]
 
+Use [Automotive CAN](automotive-can.md) to pin down what messages and interfaces a study actually observes. Place that scope in [TARA](automotive-tara.md) before treating detection as coverage for a vehicle-level risk.
+
 ## Evidence checklist
 Before comparing or adopting an in-vehicle IDS result, record:
 - Dataset provenance, and whether raw traffic (not only processed features) is available
