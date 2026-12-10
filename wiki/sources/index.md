@@ -7,6 +7,7 @@ title: Public source records
 
 These records preserve citation metadata and canonical URLs. Full captures remain private to avoid republishing source text.
 
+- [Android Automotive OS Update Bulletin — December 2026](android-aaos-bulletin-2026-12-07.md)
 - [android aaos cve 2026 11 02 ](android-aaos-cve-2026-11-02.md)
 - [android aaos cve 2026 58915 2026 11 02 ](android-aaos-cve-2026-58915-2026-11-02.md)
 - [architecture 2 0 ai agents computer system design 2025 02 01 ](architecture-2-0-ai-agents-computer-system-design-2025-02-01.md)
@@ -39,6 +40,7 @@ These records preserve citation metadata and canonical URLs. Full captures remai
 - [monitoring vulnerabilities next generation automotive operating systems 2026 07 08 ](monitoring-vulnerabilities-next-generation-automotive-operating-systems-2026-07-08.md)
 - [moving target defense sdn enabled ev charging network 2026 10 08 ](moving-target-defense-sdn-enabled-ev-charging-network-2026-10-08.md)
 - [post quantum cryptography automotive context 2026 10 28 ](post-quantum-cryptography-automotive-context-2026-10-28.md)
+- [Qualcomm Automotive FastRPC — CVE-2026-66121](qualcomm-cve-2026-66121-2026-12-08.md)
 - [sam curry forgerock two automakers 2026 11 07 ](sam-curry-forgerock-two-automakers-2026-11-07.md)
 - [scirep vanet hybrid dl secure clustering 2026 11 23 ](scirep-vanet-hybrid-dl-secure-clustering-2026-11-23.md)
 - [secfd fl secure aggregation iov charging load forecasting 2026 10 09 ](secfd-fl-secure-aggregation-iov-charging-load-forecasting-2026-10-09.md)
