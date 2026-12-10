@@ -9,6 +9,7 @@ Dated, immutable security briefings organized by publication date.
 
 See also the [[briefings/automotive/friday/index|Friday research archive]], which is separate from the daily series.
 
+- [[briefings/automotive/2026/12/2026-12-10|Automotive Cybersecurity Briefing — 2026-12-10]] — Google publishes December AAOS fixes and Qualcomm discloses an Automotive FastRPC vulnerability.
 - [[briefings/automotive/2026/12/2026-12-05|Automotive Cybersecurity Briefing — 2026-12-05]] — A December 1 paper traces vehicle security failures across component boundaries in diagnostic firmware update and radar scenarios.
 - [[briefings/automotive/2026/12/2026-12-04|Automotive Cybersecurity Briefing — 2026-12-04]] — Two December 3 papers examine embedded CAN intrusion detection on automotive hardware and benchmark leakage in V2I routing detection.
 - [[briefings/automotive/2026/12/2026-12-03|Automotive Cybersecurity Briefing — 2026-12-03]] — A new policy paper uses UN R155 to explain how mandatory procedures can coexist with risk-based cybersecurity outcomes.

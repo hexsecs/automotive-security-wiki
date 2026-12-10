@@ -6,13 +6,14 @@ aliases:
 - "Android Automotive"
 - "AAOS"
 created: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-10
 type: concept
 tags:
 - research
 - synthesis
 - infotainment
 sources:
+- wiki/sources/android-aaos-bulletin-2026-12-07.md
 - wiki/sources/android-aaos-cve-2026-58915-2026-11-02.md
 - wiki/sources/lg-uplus-iso-sae-21434-ml3-2026-11-10.md
 - wiki/sources/monitoring-vulnerabilities-next-generation-automotive-operating-systems-2026-07-08.md
@@ -34,7 +35,7 @@ Android Automotive OS (AAOS) is the vehicle-embedded build of Android that runs 
 - **Supplier process evidence for infotainment is appearing.** LG Uplus reports ISO/SAE 21434 ML3 certification applied to real infotainment software projects. ^[sources/lg-uplus-iso-sae-21434-ml3-2026-11-10.md]
 
 ## Working guidance
-- Get firmware applicability from each supplier for each AAOS branch and confirm a security patch level of 2026-11-01 or later.
+- Get firmware applicability and rollout evidence from each supplier for each AAOS branch. For December 2026, verify that the vehicle firmware includes the AAOS-specific fixes and the base Android 2026-12-05 or later patch coverage. The [December AAOS bulletin record](../sources/android-aaos-bulletin-2026-12-07.md) distinguishes the two patch sets.
 - Test isolation between driver and passenger users across lock and unlock states: notification redaction and `PendingIntent` authorization in particular.
 - Track the bulletin as a recurring monthly workstream rather than a one-off.
 
