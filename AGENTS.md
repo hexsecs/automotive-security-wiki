@@ -16,5 +16,7 @@ Link in the sentence that explains the relationship: what explains a mechanism, 
 ## Review and publish
 
 - Run `openshelf lint .`, `python -m unittest discover -s tests`, `python scripts/build_site.py`, and `python scripts/check_site_links.py _site`. Use the validator pinned by PR CI. Report new lint warnings rather than inventing metadata to silence them.
+- Keep every `summary` to one sentence of at most 160 characters; the pinned validator rejects longer ones.
+- `wiki/sources/MANIFEST.sha256` must match the committed bytes of every listed file. After the last edit under `wiki/sources/` (including `index.md`), run `openshelf checksums .`; if it reports drift only for files this change edited on purpose, such as `wiki/sources/index.md`, re-run it with `--force`. Commit the manifest last. If you cannot run commands, compute each hash from the exact final file content, never from an earlier draft.
 - Review the diff for factual support, applicability/version boundaries, genuine novelty, meaningful link context, and preservation of archive routes. Structural checks cannot decide whether two sources are independent or a conclusion follows.
 - In the PR, state the publication scope, the primary sources checked, affected durable notes, any unverified material omitted, and the validation result. After publication, check the actual Pages entry point and follow a changed link.
