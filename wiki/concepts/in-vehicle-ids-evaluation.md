@@ -6,13 +6,14 @@ aliases:
 - "vehicle IDS"
 - "intrusion detection"
 created: 2026-11-21
-updated: 2026-12-07
+updated: 2026-12-11
 type: concept
 tags:
 - research
 - synthesis
 - canarchy
 sources:
+- wiki/sources/arxiv-2612-16775-doip-ids-2026-12-10.md
 - wiki/sources/arxiv-2611-26094-phantomasq-can-masquerade-2026-11-19.md
 - wiki/sources/canmentor-large-small-model-collaboration-2026-11-05.md
 - wiki/sources/arxiv-2611-20812-cybersecurity-dataset-observatory-2026-11-16.md
@@ -51,6 +52,8 @@ In-vehicle intrusion detection systems (IDS) watch CAN and automotive Ethernet t
 - Cross-dataset comparisons and the VehicleSec structural-gap poster show why matching feature names is not enough: vehicle, message-ID space, timing and trace composition can differ materially. Report vehicle- and time-separated splits, false alarms under normal load, and confidence intervals rather than pooling unlike corpora. ^[sources/friday-cross.md] ^[sources/friday-structcan.md]
 - AutoHack contributes a real-vehicle, multi-bus dataset; a physical CAN bench tests implementation latency under an explicit setup. Neither alone establishes operational fleet performance. Record evaluation environment and resource cost alongside scores. The CANDLe conference record is a reproducibility lead, not evidence that this wiki reran it. ^[sources/friday-autohack.md] ^[sources/friday-physicalcan.md] ^[sources/friday-canbench.md] ^[sources/friday-candle.md]
 - Powertrain digital twins can formalize consistency across measurements, while X-SPUR looks at Automotive Ethernet protocol context. Compare their evaluation conditions, not their headline accuracy, before drawing any common deployment conclusion. ^[sources/friday-twin.md] ^[sources/friday-xspur.md]
+
+- The [DoIP hardware-in-the-loop preprint](../sources/arxiv-2612-16775-doip-ids-2026-12-10.md) warns that packet-level folds may share correlated traffic from one execution. Split by diagnostic session or test run and report recall by scenario before treating the benchmark as evidence of generalization.
 
 Use [Automotive CAN](automotive-can.md) to pin down what messages and interfaces a study actually observes. Place that scope in [TARA](automotive-tara.md) before treating detection as coverage for a vehicle-level risk.
 
