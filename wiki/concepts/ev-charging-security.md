@@ -8,13 +8,14 @@ aliases:
 - "OCPP"
 - "Plug & Charge"
 created: 2026-11-21
-updated: 2026-11-26
+updated: 2026-12-12
 type: concept
 tags:
 - research
 - synthesis
 - ev-charging
 sources:
+- wiki/sources/signal11-iocharger-firmware-advisories-2026-12-11.md
 - wiki/sources/zdi-united-chargers-grizzle-smart-40a-advisories-2026-11-18.md
 - wiki/sources/zdi-united-chargers-grizzle-smart-40a-updatefirmware-2026-11-19.md
 - wiki/sources/zdi-chargepoint-home-flex-advisories-2026-11-24.md
@@ -39,6 +40,7 @@ EV charging security covers the charger itself (EVSE), the OCPP link between cha
 - **A sixth advisory extended it the next day.** CVE-2026-131813 is an out-of-bounds write in OCPP `UpdateFirmware` handling that can support code execution in combination with the other issues. ^[sources/zdi-united-chargers-grizzle-smart-40a-updatefirmware-2026-11-19.md]
 - **A second residential charger followed within a week.** On 24 November 2026 ZDI published six ChargePoint Home Flex advisories (ZDI-26-1110 to ZDI-26-1115, CVE-2026-131814 to CVE-2026-131819). ZDI rates CVE-2026-131817 as network-adjacent, unauthenticated code execution (CVSS 8.8) and names firmware 2024.02.00.259-alpha for it; the other five cover authentication bypass or local privilege escalation. ChargePoint documents activation as the route to software updates, so a fix depends on the unit keeping that connectivity. ^[sources/zdi-chargepoint-home-flex-advisories-2026-11-24.md]
 - **The two clusters share a pattern.** Both are home chargers reachable from the adjacent network, ZDI published both within a week, and both put adjacent-network code execution at the top of triage. Grizzl-E adds missing firmware integrity and embedded backend credentials; Home Flex adds authentication bypass and local privilege escalation. ^[sources/zdi-united-chargers-grizzle-smart-40a-advisories-2026-11-18.md, sources/zdi-chargepoint-home-flex-advisories-2026-11-24.md]
+- **The same firmware can ship under multiple brands.** The [Iocharger disclosure](../sources/signal11-iocharger-firmware-advisories-2026-12-11.md) identifies affected firmware before `20261027` and includes distributor-branded EV chargers. Inventory by firmware platform and verify each distributor-approved build, including for units whose retail brand differs.
 - **OCPP implementations are hard to assure with one tool.** An IEEE CSR 2026 paper evaluates static-analysis (SAST) coverage across languages using OCPP implementations. OCPP is specification-heavy and open to divergent interpretation, so tool coverage that holds for one language may not hold for another. ^[sources/arxiv-2611-14362-ocpp-sast-2026-11-10.md]
 - **Plug & Charge key storage is being rethought for zonal vehicles.** ATHENE/Fraunhofer proposes one TPM 2.0 on a high-performance controller that generates, stores and uses keys for several EV communication controllers, demonstrated with emulated EVCC and SECC devices. It reduces repeated trust anchors but concentrates trust and availability in one controller. ^[sources/athene-automotive-security-plug-charge-tpm-2026-11-13.md]
 - **Battery systems are entering security standards.** A Chinese draft national standard for EV battery-management systems, open for comment from 10 November 2026, adds a test boundary between legitimate and unauthorized commands that read or modify BMS memory. ^[sources/catarc-bms-standard-draft-memory-security-2026-11-10.md]
