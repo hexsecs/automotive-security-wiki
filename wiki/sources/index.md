@@ -47,6 +47,7 @@ These records preserve citation metadata and canonical URLs. Full captures remai
 - [secfd fl secure aggregation iov charging load forecasting 2026 10 09 ](secfd-fl-secure-aggregation-iov-charging-load-forecasting-2026-10-09.md)
 - [securing autonomous vehicle systems twin aware federated reinforcement learning 2026 07 09 ](securing-autonomous-vehicle-systems-twin-aware-federated-reinforcement-learning-2026-07-09.md)
 - [self adaptive anomaly detection reinforcement learning human feedback connected vehicles 2026 07 09 ](self-adaptive-anomaly-detection-reinforcement-learning-human-feedback-connected-vehicles-2026-07-09.md)
+- [Signal 11 Iocharger firmware advisories](signal11-iocharger-firmware-advisories-2026-12-11.md)
 - [sk hynix lpddr5x iso sae 21434 2026 11 11 ](sk-hynix-lpddr5x-iso-sae-21434-2026-11-11.md)
 - [springer v2x security survey 2026 11 21 ](springer-v2x-security-survey-2026-11-21.md)
 - [thermal side channel perception attacks autonomous vehicles 2026 10 15 ](thermal-side-channel-perception-attacks-autonomous-vehicles-2026-10-15.md)

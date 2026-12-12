@@ -9,6 +9,7 @@ Dated, immutable security briefings organized by publication date.
 
 See also the [[briefings/automotive/friday/index|Friday research archive]], which is separate from the daily series.
 
+- [[briefings/automotive/2026/12/2026-12-12|Automotive Cybersecurity Briefing — 2026-12-12]] — Nine Iocharger firmware advisories apply across distributor brands.
 - [[briefings/automotive/2026/12/2026-12-11|Automotive Cybersecurity Briefing — 2026-12-11]] — A DoIP preprint benchmarks intrusion detection on a hardware-in-the-loop setup.
 - [[briefings/automotive/2026/12/2026-12-10|Automotive Cybersecurity Briefing — 2026-12-10]] — Google publishes December AAOS fixes and Qualcomm discloses an Automotive FastRPC vulnerability.
 - [[briefings/automotive/2026/12/2026-12-05|Automotive Cybersecurity Briefing — 2026-12-05]] — A December 1 paper traces vehicle security failures across component boundaries in diagnostic firmware update and radar scenarios.
