@@ -9,6 +9,7 @@ Dated, immutable security briefings organized by publication date.
 
 See also the [[briefings/automotive/friday/index|Friday research archive]], which is separate from the daily series.
 
+- [[briefings/automotive/2026/12/2026-12-14|Automotive Cybersecurity Briefing — 2026-12-14]] — The House passes H.R. 8730 and Senate unanimous-consent requests fail.
 - [[briefings/automotive/2026/12/2026-12-13|Automotive Cybersecurity Briefing — 2026-12-13]] — No new automotive-specific development qualified in the sources checked.
 - [[briefings/automotive/2026/12/2026-12-12|Automotive Cybersecurity Briefing — 2026-12-12]] — Nine Iocharger firmware advisories apply across distributor brands.
 - [[briefings/automotive/2026/12/2026-12-11|Automotive Cybersecurity Briefing — 2026-12-11]] — A DoIP preprint benchmarks intrusion detection on a hardware-in-the-loop setup.
