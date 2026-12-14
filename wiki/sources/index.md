@@ -52,6 +52,7 @@ These records preserve citation metadata and canonical URLs. Full captures remai
 - [springer v2x security survey 2026 11 21 ](springer-v2x-security-survey-2026-11-21.md)
 - [thermal side channel perception attacks autonomous vehicles 2026 10 15 ](thermal-side-channel-perception-attacks-autonomous-vehicles-2026-10-15.md)
 - [uspto karma vehicle security system 2026 11 12 ](uspto-karma-vehicle-security-system-2026-11-12.md)
+- [Connected Vehicle Security Act of 2026](us-connected-vehicle-security-act-hr8730-2026-12-09.md)
 - [vehicular edge ids post quantum cryptography 2026 11 19 ](vehicular-edge-ids-post-quantum-cryptography-2026-11-19.md)
 - [vicone ai defined vehicles 2026 10 29 ](vicone-ai-defined-vehicles-2026-10-29.md)
 - [vicone ai defined vehicles securing decisions 2026 11 19 ](vicone-ai-defined-vehicles-securing-decisions-2026-11-19.md)
