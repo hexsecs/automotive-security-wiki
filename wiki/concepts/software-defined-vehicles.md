@@ -7,13 +7,14 @@ aliases:
 - "SDVs"
 - "SDV"
 created: 2026-06-27
-updated: 2026-11-26
+updated: 2026-12-14
 type: concept
 tags:
 - research
 - source
 - synthesis
 sources:
+- wiki/sources/us-connected-vehicle-security-act-hr8730-2026-12-09.md
 - wiki/sources/moving-target-defense-sdn-enabled-ev-charging-network-2026-10-08.md
 - wiki/sources/contextualizing-security-and-privacy-of-software-defined-vehicles-2026-06-23.md
 - wiki/sources/monitoring-vulnerabilities-next-generation-automotive-operating-systems-2026-07-08.md
@@ -72,6 +73,8 @@ Wikipedia: [Software Defined Vehicle](https://en.wikipedia.org/wiki/Software_Def
 - Suppliers are packaging the update and service path as a product. ZF Commercial Vehicle Solutions announced Digital Toolbox on 24 November 2026: diagnostics, secure ECU access, software management, OTA updates and component health monitoring, which OEMs can adopt one at a time or integrate with their own backends. ^[sources/zf-digital-toolbox-2026-11-24.md]
 - When one supplier offers both diagnostics and update delivery, the split of authority between the OEM backend, the supplier service and the vehicle becomes a procurement question. Ask who can authorize diagnostic access and who can approve a software update, who holds the signing keys, how roles are separated and audited, and how the vehicle recovers when a backend is unavailable.
 - The announcement states scope only. It does not establish security conformance or field performance.
+
+- The [House-passed Connected Vehicle Security Act](../sources/us-connected-vehicle-security-act-hr8730-2026-12-09.md) proposes provenance-based restrictions and declarations for covered vehicles, software and connectivity hardware. Track it as proposed legislation alongside the existing [Commerce Department rule](https://www.bis.gov/node/22645) when reviewing supplier evidence.
 
 ## Related pages
 - [[automotive-can]]
