@@ -31,6 +31,7 @@ These records preserve citation metadata and canonical URLs. Full captures remai
 - [contextualizing security and privacy of software defined vehicles 2026 06 23 ](contextualizing-security-and-privacy-of-software-defined-vehicles-2026-06-23.md)
 - [cross domain tara to nac rule mapping automotive oem networks 2026 11 06 ](cross-domain-tara-to-nac-rule-mapping-automotive-oem-networks-2026-11-06.md)
 - [deep defence on wheels dual ids in vehicle network security 2026 10 05 ](deep-defence-on-wheels-dual-ids-in-vehicle-network-security-2026-10-05.md)
+- [EU connected-vehicle type approval proposal](eu-connected-vehicle-type-approval-com-2026-1185.md)
 - [fia wp29 200 18 vehicle data access 2026 11 18 ](fia-wp29-200-18-vehicle-data-access-2026-11-18.md)
 - [garage llm attack graph generation 2026 07 20 ](garage-llm-attack-graph-generation-2026-07-20.md)
 - [gnss spoofing threat for v2x communications 2026 06 19 ](gnss-spoofing-threat-for-v2x-communications-2026-06-19.md)

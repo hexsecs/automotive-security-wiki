@@ -7,13 +7,14 @@ aliases:
 - "SDVs"
 - "SDV"
 created: 2026-06-27
-updated: 2026-12-14
+updated: 2026-12-16
 type: concept
 tags:
 - research
 - source
 - synthesis
 sources:
+- wiki/sources/eu-connected-vehicle-type-approval-com-2026-1185.md
 - wiki/sources/us-connected-vehicle-security-act-hr8730-2026-12-09.md
 - wiki/sources/moving-target-defense-sdn-enabled-ev-charging-network-2026-10-08.md
 - wiki/sources/contextualizing-security-and-privacy-of-software-defined-vehicles-2026-06-23.md
@@ -75,6 +76,8 @@ Wikipedia: [Software Defined Vehicle](https://en.wikipedia.org/wiki/Software_Def
 - The announcement states scope only. It does not establish security conformance or field performance.
 
 - The [House-passed Connected Vehicle Security Act](../sources/us-connected-vehicle-security-act-hr8730-2026-12-09.md) proposes provenance-based restrictions and declarations for covered vehicles, software and connectivity hardware. Track it as proposed legislation alongside the existing [Commerce Department rule](https://www.bis.gov/node/22645) when reviewing supplier evidence.
+
+- The [EU type-approval proposal](../sources/eu-connected-vehicle-type-approval-com-2026-1185.md) would add controls over who can access connected vehicles remotely and how designated authorities can verify or end that access. Map authorization and revocation across OEM and supplier backends as part of evaluating the draft.
 
 ## Related pages
 - [[automotive-can]]
