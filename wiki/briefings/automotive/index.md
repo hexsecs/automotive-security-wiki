@@ -9,6 +9,7 @@ Dated, immutable security briefings organized by publication date.
 
 See also the [[briefings/automotive/friday/index|Friday research archive]], which is separate from the daily series.
 
+- [[briefings/automotive/2026/12/2026-12-18|Automotive Cybersecurity Briefing — 2026-12-18]] — The House concurs in the Senate amendments to H.R. 8730.
 - [[briefings/automotive/2026/12/2026-12-17|Automotive Cybersecurity Briefing — 2026-12-17]] — The Senate passes H.R. 8730 with higher proposed vehicle ownership thresholds.
 - [[briefings/automotive/2026/12/2026-12-16|Automotive Cybersecurity Briefing — 2026-12-16]] — A House procedural vote and an EU remote-access proposal affect connected-vehicle policy tracking.
 - [[briefings/automotive/2026/12/2026-12-15|Automotive Cybersecurity Briefing — 2026-12-15]] — The Senate places H.R. 8730 on its legislative calendar.
