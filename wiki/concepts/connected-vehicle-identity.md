@@ -17,6 +17,7 @@ sources:
 - wiki/sources/cert-in-tata-ira-app-vulnerabilities-2026-11-04.md
 - wiki/sources/vicone-q3-2026-automotive-cyber-incidents.md
 - wiki/sources/fia-wp29-200-18-vehicle-data-access-2026-11-18.md
+- wiki/sources/sae-2026-36-0647-connected-fleet-backends.md
 confidence: medium
 contested: false
 contradictions: []
@@ -33,6 +34,7 @@ Connected vehicles are reached through customer accounts, mobile apps, identity 
 - **Companion apps leak the keys.** CERT-In reported four high-severity flaws in older builds of Tata Motors' iRA 2.0 and iRA.ev apps: hard-coded credentials and API material, unsafe WebView URL and origin handling, tokens in logs, and ineffective certificate pinning. Fixed versions are iRA 2.0 26.8.2 and iRA.ev 26.9.1. ^[sources/cert-in-tata-ira-app-vulnerabilities-2026-11-04.md]
 - **Regulators are being asked for a common permission model.** In an informal WP.29 submission dated 18 November 2026, FIA proposes exploring a common reference for vehicle-data authentication and authorization: roles, assurance levels, and how permissions are expressed and recognized. Its examples are automated-driving records, fuel and energy consumption data, electronic inspections and digital keys. That is the account-to-vehicle boundary above, generalized to third parties. ^[sources/fia-wp29-200-18-vehicle-data-access-2026-11-18.md]
 - **Incidents are not only in the enterprise.** VicOne observed 400 automotive cybersecurity incidents in Q3 2026: 174 involved in-vehicle systems and 149 enterprise IT, with ransomware in 97. The counts are proprietary observations, not a census. ^[sources/vicone-q3-2026-automotive-cyber-incidents.md]
+- A [connected-fleet reference architecture](../sources/sae-2026-36-0647-connected-fleet-backends.md) extends the account-to-vehicle boundary to tenant access and OTA campaign authority. Include those privileges and their audit trails in the vehicle cybersecurity case. The public abstract describes a proposed architecture.
 
 ## Working guidance
 - Audit identity deployments (ForgeRock/PingIDM and others) for exposed admin consoles such as `/system/console`, default or staging credentials, and edge-versus-backend path discrepancies.
