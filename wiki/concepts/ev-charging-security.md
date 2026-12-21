@@ -23,6 +23,7 @@ sources:
 - wiki/sources/athene-automotive-security-plug-charge-tpm-2026-11-13.md
 - wiki/sources/catarc-bms-standard-draft-memory-security-2026-11-10.md
 - wiki/sources/secfd-fl-secure-aggregation-iov-charging-load-forecasting-2026-10-09.md
+- wiki/sources/oca-ocpp-crypto-migration-2026-12-18.md
 confidence: medium
 contested: false
 contradictions: []
@@ -45,6 +46,7 @@ EV charging security covers the charger itself (EVSE), the OCPP link between cha
 - **Plug & Charge key storage is being rethought for zonal vehicles.** ATHENE/Fraunhofer proposes one TPM 2.0 on a high-performance controller that generates, stores and uses keys for several EV communication controllers, demonstrated with emulated EVCC and SECC devices. It reduces repeated trust anchors but concentrates trust and availability in one controller. ^[sources/athene-automotive-security-plug-charge-tpm-2026-11-13.md]
 - **Battery systems are entering security standards.** A Chinese draft national standard for EV battery-management systems, open for comment from 10 November 2026, adds a test boundary between legitimate and unauthorized commands that read or modify BMS memory. ^[sources/catarc-bms-standard-draft-memory-security-2026-11-10.md]
 - **Charging data is also a privacy problem.** Federated charging-load forecasting work uses masking and secure aggregation, but its key-management assumptions still need operational validation. ^[sources/secfd-fl-secure-aggregation-iov-charging-load-forecasting-2026-10-09.md]
+- The [OCA migration advisory](../sources/oca-ocpp-crypto-migration-2026-12-18.md) recommends verifying charger–backend interoperability before retiring legacy configurations. Include certificate chains, firmware verification and boot trust in the inventory, and preserve certificate validation during rollout.
 
 ## Recurring controls
 - Inventory deployed chargers, including firmware versions, and isolate OCPP and management interfaces from untrusted adjacent networks.

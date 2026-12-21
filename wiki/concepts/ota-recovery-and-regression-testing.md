@@ -9,6 +9,7 @@ sources:
 - wiki/sources/friday-patchlings.md
 - wiki/sources/friday-crisp.md
 - wiki/sources/friday-dacer.md
+- wiki/sources/sae-2026-36-0590-commercial-vehicle-ota.md
 confidence: medium
 summary: Separate update authorization, interrupted-install recovery, safety regression, and runtime recovery evidence for constrained automotive ECUs.
 ---
@@ -22,6 +23,7 @@ Signed metadata and a valid image establish an authorization claim, not proof th
 - **Constrained storage.** Patchlings explores an A/B-equivalent recovery strategy for single-bank ECUs. Treat the retained baseline and patch region as part of the recovery case, not as a substitute for secure update metadata or a deployed safety certification. ^[sources/friday-patchlings.md]
 - **Regression selection.** CRISP prioritizes safety regression cases for cyber-physical software changes. Its prioritization evidence does not validate cryptographic authenticity, rollback authorization or supply-chain provenance. ^[sources/friday-crisp.md]
 - **After activation.** DACER explores runtime attestation and coordinated repair. Distinguish that prototype from installation recovery, and test repair authorization, safe vehicle states and availability assumptions separately. ^[sources/friday-dacer.md]
+- The [SAE bus OTA paper](../sources/sae-2026-36-0590-commercial-vehicle-ota.md) treats parameter campaigns as a distinct update class and proposes criticality-based planning for legacy CAN fleets. Review authorization and backup evidence for parameter changes as part of the retrofit. The public abstract describes the framework.
 
 ## Verification boundaries
 

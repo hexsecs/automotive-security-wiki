@@ -92,3 +92,6 @@ These records preserve citation metadata and canonical URLs. Full captures remai
 - [wolfSSL: Embedded Security and AURIX TC4xx Support](friday-wolf.md)
 - [X-SPUR: Explainable Surprisal-Based Protocol-Aware Unsupervised Reasoning for Automotive Ethernet Intrusion Detection](friday-xspur.md)
 - [Lightweight Zero Trust via Automotive SDN](friday-zt.md)
+- [OCA-SecAdv-2026-001 — OCPP cryptographic migration](oca-ocpp-crypto-migration-2026-12-18.md)
+- [Requirements for Firmware and Parameter Over-the-Air (FOTA/POTA) Updates in Commercial Vehicles](sae-2026-36-0590-commercial-vehicle-ota.md)
+- [API and Backend Security in Connected Fleets: Mitigating Mass Attacks in Software-Defined Vehicles](sae-2026-36-0647-connected-fleet-backends.md)
