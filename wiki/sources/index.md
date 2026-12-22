@@ -95,3 +95,4 @@ These records preserve citation metadata and canonical URLs. Full captures remai
 - [OCA-SecAdv-2026-001 — OCPP cryptographic migration](oca-ocpp-crypto-migration-2026-12-18.md)
 - [Requirements for Firmware and Parameter Over-the-Air (FOTA/POTA) Updates in Commercial Vehicles](sae-2026-36-0590-commercial-vehicle-ota.md)
 - [API and Backend Security in Connected Fleets: Mitigating Mass Attacks in Software-Defined Vehicles](sae-2026-36-0647-connected-fleet-backends.md)
+- [On the Impact of Quantum-Safe Authentication for Safety-Critical V2X Communications](arxiv-2612-33376-v2x-signature-overhead-2026-12-20.md)
