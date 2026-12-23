@@ -27,6 +27,7 @@ These records preserve citation metadata and canonical URLs. Full captures remai
 - [catarc automotive ai cybersecurity guidance drafts 2026 11 10 ](catarc-automotive-ai-cybersecurity-guidance-drafts-2026-11-10.md)
 - [catarc bms standard draft memory security 2026 11 10 ](catarc-bms-standard-draft-memory-security-2026-11-10.md)
 - [cert in tata ira app vulnerabilities 2026 11 04 ](cert-in-tata-ira-app-vulnerabilities-2026-11-04.md)
+- [Hybrid CAN IDS and sender attribution](cmc-hybrid-can-ids-origin-backtrace-2026-12-22.md)
 - [communication efficient private federated reinforcement learning vehicular networks 2026 10 29 ](communication-efficient-private-federated-reinforcement-learning-vehicular-networks-2026-10-29.md)
 - [contextualizing security and privacy of software defined vehicles 2026 06 23 ](contextualizing-security-and-privacy-of-software-defined-vehicles-2026-06-23.md)
 - [cross domain tara to nac rule mapping automotive oem networks 2026 11 06 ](cross-domain-tara-to-nac-rule-mapping-automotive-oem-networks-2026-11-06.md)
