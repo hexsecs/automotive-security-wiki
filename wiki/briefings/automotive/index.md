@@ -9,6 +9,7 @@ Dated, immutable security briefings organized by publication date.
 
 See also the [[briefings/automotive/friday/index|Friday research archive]], which is separate from the daily series.
 
+- [[briefings/automotive/2026/12/2026-12-24|Automotive Cybersecurity Briefing — 2026-12-24]] — Official records confirm presidential presentment of H.R. 8730.
 - [[briefings/automotive/2026/12/2026-12-23|Automotive Cybersecurity Briefing — 2026-12-23]] — A CAN IDS paper reports dataset-dependent false alarms and GovInfo publishes enrolled H.R. 8730.
 - [[briefings/automotive/2026/12/2026-12-22|Automotive Cybersecurity Briefing — 2026-12-22]] — A V2X simulation compares reception at three signed safety-message sizes.
 - [[briefings/automotive/2026/12/2026-12-21|Automotive Cybersecurity Briefing — 2026-12-21]] — OCA recommends staged OCPP migration and SAE publishes two fleet-security papers.
