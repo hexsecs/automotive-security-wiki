@@ -18,6 +18,7 @@ These records preserve citation metadata and canonical URLs. Full captures remai
 - [arxiv 2611 26094 phantomasq can masquerade 2026 11 19 ](arxiv-2611-26094-phantomasq-can-masquerade-2026-11-19.md)
 - [DoIP intrusion-detection evaluation](arxiv-2612-16775-doip-ids-2026-12-10.md)
 - [athene automotive security plug charge tpm 2026 11 13 ](athene-automotive-security-plug-charge-tpm-2026-11-13.md)
+- [AUTOCRYPT Gen 3 HSM post-quantum support](autocrypt-hsm-gen3-pqc-2026-12-23.md)
 - [automotive hsms architectural challenges security implications 2026 08 25 ](automotive-hsms-architectural-challenges-security-implications-2026-08-25.md)
 - [beyond smart homes iot vulnerabilities automotive 2026 10 30 ](beyond-smart-homes-iot-vulnerabilities-automotive-2026-10-30.md)
 - [block harbor automotive threat matrix 2026 11 04 ](block-harbor-automotive-threat-matrix-2026-11-04.md)
