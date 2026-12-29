@@ -9,6 +9,7 @@ Dated, immutable security briefings organized by publication date.
 
 See also the [[briefings/automotive/friday/index|Friday research archive]], which is separate from the daily series.
 
+- [[briefings/automotive/2026/12/2026-12-29|Automotive Cybersecurity Briefing — 2026-12-29]] — TinyCAN-LLM reports CAN intrusion-detection results on a balanced benchmark.
 - [[briefings/automotive/2026/12/2026-12-28|Automotive Cybersecurity Briefing — 2026-12-28]] — The sources checked yielded no qualifying new development.
 - [[briefings/automotive/2026/12/2026-12-27|Automotive Cybersecurity Briefing — 2026-12-27]] — The sources checked yielded no qualifying new development.
 - [[briefings/automotive/2026/12/2026-12-26|Automotive Cybersecurity Briefing — 2026-12-26]] — The sources checked yielded no qualifying new development.
