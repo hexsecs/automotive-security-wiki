@@ -5,13 +5,14 @@ aliases:
 - "CAN bus"
 - "Controller Area Network"
 created: 2026-05-22
-updated: 2026-11-26
+updated: 2026-12-30
 type: concept
 tags:
 - software
 - canarchy
 - research
 sources:
+- wiki/sources/arxiv-2612-45559-can-sync-2026-12-28.md
 - wiki/sources/moving-target-defense-sdn-enabled-ev-charging-network-2026-10-08.md
 - wiki/sources/mids-detecting-stealthy-masquerade-and-tampering-attacks-on-can-bus-via-bidirectional-mamba-2026-06-17.md
 - wiki/sources/deep-defence-on-wheels-dual-ids-in-vehicle-network-security-2026-10-05.md
@@ -32,6 +33,8 @@ Automotive CAN refers to Controller Area Network systems and data used in vehicl
 Wikipedia: [CAN bus](https://en.wikipedia.org/wiki/CAN_bus)
 
 When comparing network defenses, separate what the network or gateway enforces from what can be observed. The [IDS evaluation note](in-vehicle-ids-evaluation.md) explains what dataset and deployment evidence is needed before relying on detection.
+
+The [CAN identifier synchronization preprint](../sources/arxiv-2612-45559-can-sync-2026-12-28.md) models how ECUs can disagree on the active mapping after a change. Require an all-ECU activation criterion and defined recovery behavior before adopting identifier reconfiguration. The evidence comes from simulation, so validate on the target bus under representative loss, timing variation and ECU restarts.
 
 ## Current notes
 - Useful future subtopics may include J1939, UDS, SocketCAN, decoding workflows, trace analysis, diagnostic automation, and stealthy attack detection.

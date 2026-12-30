@@ -17,6 +17,8 @@ These records preserve citation metadata and canonical URLs. Full captures remai
 - [arxiv 2611 22682 culypso vehicular unlearning 2026 11 17 ](arxiv-2611-22682-culypso-vehicular-unlearning-2026-11-17.md)
 - [arxiv 2611 26094 phantomasq can masquerade 2026 11 19 ](arxiv-2611-26094-phantomasq-can-masquerade-2026-11-19.md)
 - [DoIP intrusion-detection evaluation](arxiv-2612-16775-doip-ids-2026-12-10.md)
+- [Dynamic Identifier Reconfiguration for Automotive CAN Cybersecurity](arxiv-2612-45559-can-sync-2026-12-28.md)
+- [Saliency-Guided Dual Watermarking for V2X HD Maps](arxiv-2612-46853-v2x-map-watermarking-2026-12-29.md)
 - [athene automotive security plug charge tpm 2026 11 13 ](athene-automotive-security-plug-charge-tpm-2026-11-13.md)
 - [TinyCAN-LLM CAN intrusion detection](arxiv-2612-44823-tinycan-llm-2026-12-28.md)
 - [AUTOCRYPT Gen 3 HSM post-quantum support](autocrypt-hsm-gen3-pqc-2026-12-23.md)
