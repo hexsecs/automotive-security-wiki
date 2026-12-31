@@ -6,13 +6,14 @@ aliases:
 - "vehicle IDS"
 - "intrusion detection"
 created: 2026-11-21
-updated: 2026-12-11
+updated: 2026-12-31
 type: concept
 tags:
 - research
 - synthesis
 - canarchy
 sources:
+- wiki/sources/pastech-28-tara-can-ids-2026-12-25.md
 - wiki/sources/arxiv-2612-16775-doip-ids-2026-12-10.md
 - wiki/sources/arxiv-2611-26094-phantomasq-can-masquerade-2026-11-19.md
 - wiki/sources/canmentor-large-small-model-collaboration-2026-11-05.md
@@ -56,6 +57,8 @@ In-vehicle intrusion detection systems (IDS) watch CAN and automotive Ethernet t
 - The [DoIP hardware-in-the-loop preprint](../sources/arxiv-2612-16775-doip-ids-2026-12-10.md) warns that packet-level folds may share correlated traffic from one execution. Split by diagnostic session or test run and report recall by scenario before treating the benchmark as evidence of generalization.
 
 Use [Automotive CAN](automotive-can.md) to pin down what messages and interfaces a study actually observes. Place that scope in [TARA](automotive-tara.md) before treating detection as coverage for a vehicle-level risk.
+
+The [Anadolu Isuzu design](../sources/pastech-28-tara-can-ids-2026-12-25.md) traces the set of CAN messages monitored by a timing-based IDS to threat analysis results. Check coverage of timing-preserving misuse separately and use target-gateway measurements to validate detection and resource use.
 
 ## Evidence checklist
 Before comparing or adopting an in-vehicle IDS result, record:

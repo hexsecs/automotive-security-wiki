@@ -9,6 +9,7 @@ Dated, immutable security briefings organized by publication date.
 
 See also the [[briefings/automotive/friday/index|Friday research archive]], which is separate from the daily series.
 
+- [[briefings/automotive/2026/12/2026-12-31|Automotive Cybersecurity Briefing — 2026-12-31]] — Two papers cover V2X alert forwarding and threat-driven CAN IDS coverage.
 - [[briefings/automotive/2026/12/2026-12-30|Automotive Cybersecurity Briefing — 2026-12-30]] — Two preprints test CAN synchronization and watermark recovery on incomplete V2X map meshes.
 - [[briefings/automotive/2026/12/2026-12-29|Automotive Cybersecurity Briefing — 2026-12-29]] — TinyCAN-LLM reports CAN intrusion-detection results on a balanced benchmark.
 - [[briefings/automotive/2026/12/2026-12-28|Automotive Cybersecurity Briefing — 2026-12-28]] — The sources checked yielded no qualifying new development.
