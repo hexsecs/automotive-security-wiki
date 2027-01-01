@@ -8,13 +8,14 @@ aliases:
 - "VANET"
 - "vehicular ad hoc networks"
 created: 2026-11-26
-updated: 2026-12-31
+updated: 2027-01-01
 type: concept
 tags:
 - research
 - synthesis
 - v2x
 sources:
+- wiki/sources/arxiv-2612-49596-platoon-privacy-2026-12-31.md
 - wiki/sources/arxiv-2612-48833-v2x-alert-forwarding-2026-12-30.md
 - wiki/sources/springer-v2x-security-survey-2026-11-21.md
 - wiki/sources/scirep-vanet-hybrid-dl-secure-clustering-2026-11-23.md
@@ -44,6 +45,8 @@ Vehicle-to-everything (V2X) communication connects vehicles to each other (V2V),
 - **Public evidence for detectors is thin.** The Cybersecurity Dataset Observatory finds limited public V2X and vehicular-network datasets. ^[sources/arxiv-2611-20812-cybersecurity-dataset-observatory-2026-11-16.md] A vehicular edge study shows why splits matter: it splits VeReMi NextGen by sender so the same vehicle does not appear in training and test data. ^[sources/vehicular-edge-ids-post-quantum-cryptography-2026-11-19.md] See [[concepts/in-vehicle-ids-evaluation|In-Vehicle IDS Evaluation]].
 
 The [alert-forwarding replay](../sources/arxiv-2612-48833-v2x-alert-forwarding-2026-12-30.md) measures true- and mistaken-alert reach separately. Test both at matched operating points and account for channel contention before using relay rules in a vehicle.
+
+The [platoon privacy preprint](../sources/arxiv-2612-49596-platoon-privacy-2026-12-31.md) separates shared control data from internal spacing targets in simulation. Evaluate what a receiver can infer from both message content and changes over time.
 
 ## Working guidance
 - In a V2X TARA, map prevention and detection separately for direct and network-mediated paths, and use the survey's taxonomy to check for gaps.

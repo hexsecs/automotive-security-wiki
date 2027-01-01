@@ -7,13 +7,14 @@ aliases:
 - "SDVs"
 - "SDV"
 created: 2026-06-27
-updated: 2026-12-16
+updated: 2027-01-01
 type: concept
 tags:
 - research
 - source
 - synthesis
 sources:
+- wiki/sources/white-house-hr8730-signing-2026-12-31.md
 - wiki/sources/eu-connected-vehicle-type-approval-com-2026-1185.md
 - wiki/sources/us-connected-vehicle-security-act-hr8730-2026-12-09.md
 - wiki/sources/moving-target-defense-sdn-enabled-ev-charging-network-2026-10-08.md
@@ -75,7 +76,7 @@ Wikipedia: [Software Defined Vehicle](https://en.wikipedia.org/wiki/Software_Def
 - When one supplier offers both diagnostics and update delivery, the split of authority between the OEM backend, the supplier service and the vehicle becomes a procurement question. Ask who can authorize diagnostic access and who can approve a software update, who holds the signing keys, how roles are separated and audited, and how the vehicle recovers when a backend is unavailable.
 - The announcement states scope only. It does not establish security conformance or field performance.
 
-- The [House-passed Connected Vehicle Security Act](../sources/us-connected-vehicle-security-act-hr8730-2026-12-09.md) proposes provenance-based restrictions and declarations for covered vehicles, software and connectivity hardware. Track it as proposed legislation alongside the existing [Commerce Department rule](https://www.bis.gov/node/22645) when reviewing supplier evidence.
+- The [Connected Vehicle Security Act was signed on December 30, 2026](../sources/white-house-hr8730-signing-2026-12-31.md). Check vehicle, software and hardware sourcing against their separate dates and exceptions in the [enrolled text](https://www.govinfo.gov/content/pkg/BILLS-119hr8730enr/html/BILLS-119hr8730enr.htm) and applicable [Commerce Department rules](https://www.bis.gov/node/22645).
 
 - The [EU type-approval proposal](../sources/eu-connected-vehicle-type-approval-com-2026-1185.md) would add controls over who can access connected vehicles remotely and how designated authorities can verify or end that access. Map authorization and revocation across OEM and supplier backends as part of evaluating the draft.
 
